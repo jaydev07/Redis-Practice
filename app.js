@@ -11,6 +11,7 @@ client.on('error', (err) => {
   console.log('Error ' + err);
 });
 
+// Cache as a meddileware
 const getFromCache = async (req, res, next) => {
     const userName = req.params.userName;
 
